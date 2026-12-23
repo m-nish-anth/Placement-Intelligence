@@ -1,0 +1,67 @@
+# ── Python cache ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+build/
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Secrets / environment ─────────────────────────────────────
+.env
+*.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+
+# ── Test artifacts ────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+/tests/index-*.js
+/tests/graph_test.png
+
+# ── LangGraph internal ────────────────────────────────────────
+.langgraph_api/
+_tmp_validation_golden/
+scratch.py
+confidence_scores.txt
+
+# ── IDE / OS files ────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+._*
+Desktop.ini
+
+# ── Large binaries ────────────────────────────────────────────
+*.zip
+*.war
+*.exe
+*.dll
+
+# ── Node modules (frontend) ───────────────────────────────────
+node_modules/
+dist/
+
+# ── Local Jenkins state (keep Jenkinsfile and pipeline config) ─
+/jenkins-home/
+/jenkins_local/
+/jenkins-service/

@@ -1,0 +1,72 @@
+# ── Python cache ─────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+build/
+**/build/
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+**/node_modules/
+
+# ── Secrets / environment ─────────────────────────────────────
+# Backend secrets
+Lango/Lango/Langraph/.env
+# Frontend secrets (Supabase keys — never bake into image)
+pesce-insight-nexus-main/pesce-insight-nexus-main/.env
+# Allow examples through
+!**/.env.example
+
+# ── Frontend build output & junctions ──────────────────────────
+pesce-insight-nexus-main/pesce-insight-nexus-main/dist/
+pesce-insight-nexus-main/pesce-insight-nexus-main/dist-ssr/
+pesce-insight-nexus-main/pesce-insight-nexus-main/.output/
+pesce-insight-nexus-main/pesce-insight-nexus-main/.vinxi/
+pesce-insight-nexus-main/pesce-insight-nexus-main/.tanstack/
+pesce-insight-nexus-main/pesce-insight-nexus-main/.wrangler/
+pesce-insight-nexus-main/pesce-insight-nexus-main/public/output
+
+# ── Backend output ────────────────────────────────────────────
+Lango/Lango/Langraph/output/
+
+
+# ── Test artifacts ────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# ── LangGraph internal ────────────────────────────────────────
+.langgraph_api/
+_tmp_validation_golden/
+scratch.py
+confidence_scores.txt
+
+# ── IDE / OS files ────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ── Git ───────────────────────────────────────────────────────
+.git/
+.gitignore
+.gitattributes
+
+# ── Docs / misc ───────────────────────────────────────────────
+*.md
+*.zip
+*.war
+
+# ── Jenkins ───────────────────────────────────────────────────
+jenkins-home/
+jenkins.war
